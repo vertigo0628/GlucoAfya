@@ -13,15 +13,12 @@ import java.util.concurrent.TimeUnit
 
 object NvidiaAiService {
 
-    const val DEFAULT_KEY = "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"
-    const val DEFAULT_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b"
-    private const val BASE_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
+    const val DEFAULT_KEY = ""
+    const val DEFAULT_MODEL = ""
+    private const val BASE_URL = ""
 
     private val CANDIDATE_MODELS = listOf(
-        "nvidia/nemotron-3.5-lightning-30b-a3b",
-        "meta/llama-3.1-70b-instruct",
-        "meta/llama-3.1-8b-instruct",
-        "nvidia/llama-3.1-nemotron-70b-instruct"
+       //models go here
     )
 
     var currentApiKey: String = DEFAULT_KEY
